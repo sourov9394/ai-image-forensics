@@ -31,11 +31,9 @@ Open-source **Computer Vision & Explainable AI** benchmark built with PyTorch, `
 
 ## Visual Results
 
-&lt;img src=&quot;model_comparison.png&quot; alt=&quot;Model Comparison&quot; width=&quot;100%&quot; /&gt;
-
-&lt;img src=&quot;gradcam_explanations.png&quot; alt=&quot;Grad-CAM Explainability&quot; width=&quot;100%&quot; /&gt;
-
-&lt;img src=&quot;robustness_test.png&quot; alt=&quot;Robustness Stress Test&quot; width=&quot;100%&quot; /&gt;
+<img src="model_comparison.png" width="100%">
+<img src="gradcam_explanations.png" width="100%">
+<img src="robustness_test.png" width="100%">
 
 ## Run Locally or in Google Colab (Free T4 GPU)
 
